@@ -10,6 +10,7 @@ sealed interface Vector<T : Number> {
 
 data class IntVector(override val x: Int, override val y: Int) : Vector<Int> {
     operator fun plus(other: IntVector) = IntVector(x + other.x, y + other.y)
+    operator fun minus(other: IntVector) = IntVector(x - other.x, y - other.y)
 }
 
 sealed interface Vector3<T : Number> {

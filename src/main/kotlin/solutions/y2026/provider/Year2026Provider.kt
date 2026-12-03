@@ -3,6 +3,7 @@ package cc.hubisoft.solutions.y2026.provider
 import cc.hubisoft.runner.DaySolution
 import cc.hubisoft.runner.DaySolutionProvider
 import cc.hubisoft.solutions.y2026.d02.FulminatingFarmland
+import cc.hubisoft.solutions.y2026.d03.FoggyForrest
 import cc.hubisoft.solutions.y2026.day01.DustyShed
 import cc.hubisoft.utils.readFile
 
@@ -13,6 +14,7 @@ object Year2026Provider : DaySolutionProvider {
     private val days = mapOf(
         1 to { DustyShed(readFile(YEAR, "day01")) },
         2 to { FulminatingFarmland(readFile(YEAR, "day02").first()) },
+        3 to { FoggyForrest(readFile(YEAR, "day03")) }
     )
 
     override fun findDay(day: Int): DaySolution? = days[day]?.invoke()
