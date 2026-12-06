@@ -5,6 +5,7 @@ import cc.hubisoft.runner.DaySolutionProvider
 import cc.hubisoft.solutions.y2026.d02.FulminatingFarmland
 import cc.hubisoft.solutions.y2026.d03.FoggyForrest
 import cc.hubisoft.solutions.y2026.d04.PerilousPier
+import cc.hubisoft.solutions.y2026.d05.RhythmicFactory
 import cc.hubisoft.solutions.y2026.day01.DustyShed
 import cc.hubisoft.utils.readFile
 
@@ -17,6 +18,7 @@ object Year2026Provider : DaySolutionProvider {
         2 to { FulminatingFarmland(readFile(YEAR, "day02").first()) },
         3 to { FoggyForrest(readFile(YEAR, "day03")) },
         4 to { PerilousPier(readFile(YEAR, "day04")) },
+        5 to { RhythmicFactory(readFile(YEAR, "day05").first()) },
     )
 
     override fun findDay(day: Int): DaySolution? = days[day]?.invoke()
